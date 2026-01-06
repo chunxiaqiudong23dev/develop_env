@@ -1,0 +1,30 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                              https://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+  <proxies>
+    <proxy>
+      <id>corp-proxy-https</id>
+      <active>true</active>
+      <protocol>https</protocol>
+      <host>JEJP1PRFP001.sgn.suntory.co.jp</host>
+      <port>9400</port>
+
+      <!-- 社内だけは直接通信 -->
+      <nonProxyHosts>localhost|127.0.0.1</nonProxyHosts>
+    </proxy>
+
+    <proxy>
+      <id>corp-proxy-http</id>
+      <active>true</active>
+      <protocol>http</protocol>
+      <host>JEJP1PRFP001.sgn.suntory.co.jp</host>
+      <port>9400</port>
+
+      <!-- 社内だけは直接通信 -->
+      <nonProxyHosts>localhost|127.0.0.1</nonProxyHosts>
+    </proxy>
+  </proxies>
+
+</settings>
